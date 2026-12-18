@@ -1,0 +1,98 @@
+:root {
+  color-scheme: light;
+  --paper: #fafaf6;
+  --ink: #172624;
+  --pine: #164c3e;
+  --lime: #c9f87f;
+  --muted: #526860;
+  --line: #dbe3d9;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+* { box-sizing: border-box }
+body,h1,h2,h3,p,figure { margin: 0 }
+body { line-height: 1.55; -webkit-font-smoothing: antialiased }
+a { color: var(--pine); text-underline-offset: .22em; text-decoration-thickness: 1px }
+a:hover { text-decoration-thickness: 2px }
+a:focus-visible,summary:focus-visible { outline: 3px solid #378469; outline-offset: 5px }
+.skip { position: absolute; top: -10rem; padding: 12px; background: white }
+.skip:focus { z-index: 2; top: 0 }
+.wrap { width: min(1180px, 89%); margin-inline: auto }
+header,header nav,.brand,.cta,.badge,.plus,footer { display: flex; align-items: center }
+header { padding: 26px 0; justify-content: space-between; gap: 20px }
+header a,.cta { text-decoration: none }
+.brand { gap: 10px; color: var(--ink); font-size: 25px; font-weight: 750; letter-spacing: -1px }
+header nav { gap: clamp(20px,3.2vw,50px); font-weight: 550; font-size: 15px }
+header nav a { padding: 10px 0; color: var(--ink) }
+header nav a:hover,header nav [aria-current] { text-decoration: underline; text-decoration-color: #45886e }
+header nav a:last-child { border: 1px solid #aec4b9; padding: 9px 22px; border-radius: 30px; color: var(--pine) }
+header nav a:last-child:hover,header nav a:last-child[aria-current] { background: #e8f1e4; text-decoration: none }
+.hero { display: grid; grid-template-columns: 46% 54%; align-items: center; padding: 19px 0 54px }
+.hero-copy { padding: 20px 0; position: relative; z-index: 1 }
+.badge { width: fit-content; gap: 9px; padding: 6px 14px; background: #e7f5dd; color: var(--pine); font-weight: 600; font-size: 14px; border-radius: 30px }
+.hero h1 { font-size: clamp(54px,6.25vw,85px); line-height: 1.04; letter-spacing: -.061em; font-weight: 730; margin: 24px 0 }
+.hero h1 em { font-family: Georgia, "Times New Roman", serif; font-weight: 400; color: var(--pine); letter-spacing: -.053em }
+.intro { max-width: 445px; color: var(--muted); font-size: clamp(17px,1.4vw,20px); line-height: 1.6 }
+.cta { padding: 15px 24px; border-radius: 28px; width: fit-content; font-size: 16px; font-weight: 600; gap: 24px; color: white; background: var(--pine); margin-top: 29px }
+.cta:hover { background: #0f382c }
+.cta svg { color: var(--lime) }
+.note { margin-top: 14px; color: var(--muted); font-size: 14px }
+.art { width: 100%; height: auto; display: block; overflow: visible }
+.steps { display: grid; grid-template-columns: repeat(3,1fr); gap: clamp(30px,5vw,76px); padding: 48px 0; border-top: 1px solid var(--line) }
+.step span { color: var(--pine); font-size: 14px; font-weight: 700; background: #e6f0e3; display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50% }
+.step h2 { margin: 15px 0 8px; font-size: clamp(20px,1.65vw,24px); line-height: 1.25; letter-spacing: -.035em }
+.step p { color: var(--muted); font-size: 16px }
+.plus { color: white; background: var(--pine); gap: 28px; border-radius: 26px; margin: 8px auto 26px; padding: 36px 42px }
+.plus h2 { font-size: 28px; letter-spacing: -1px; flex: none }
+.plus span,.plus a { color: var(--lime) }
+.plus p { max-width: 660px; color: #f1f6ed }
+.plus a { margin-left: auto; flex: none; font-weight: 600 }
+footer { border-top: 1px solid var(--line); padding: 28px 0 38px; color: var(--muted); font-size: 14px; justify-content: space-between; gap: 18px }
+footer strong { color: var(--ink) }
+.article { width: min(740px, 89%); margin: 50px auto 76px; font-size: 17px; line-height: 1.68; overflow-wrap: anywhere }
+.article h1 { font-size: clamp(38px,5vw,62px); line-height: 1.08; letter-spacing: -.055em; margin: 8px 0 20px }
+.article .kicker { font-size: 14px; font-weight: 600; color: var(--pine) }
+.article h2 { font-size: clamp(22px,2.3vw,27px); line-height: 1.22; letter-spacing: -.03em; margin: 36px 0 12px; scroll-margin-top: 18px }
+.article p,.article li,details p { color: #364e46 }
+.article p + p,.article li + li { margin-top: 12px }
+.article ol,.article ul { padding-left: 22px; margin: 10px 0 }
+.article strong { color: var(--ink) }
+.article .jump { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 22px; font-size: 15px }
+.article .callout { border-radius: 18px; padding: 22px; background: #eaf2e4; margin-top: 20px }
+.article .callout h2 { margin-top: 0 }
+details { border-top: 1px solid var(--line); padding: 18px 0; margin-top: 32px }
+summary { cursor: pointer; color: var(--pine); font-weight: 600 }
+details p { margin-top: 12px; max-width: 74ch }
+@media (max-width: 940px) {
+  .wrap { width: 91% }
+  .plus { padding: 28px; gap: 16px; flex-wrap: wrap }
+  .plus a { margin-left: 0 }
+  footer { flex-wrap: wrap; gap: 8px 24px }
+  footer div:nth-child(2) { order: 3; width: 100% }
+}
+@media (max-width: 760px) {
+  .wrap { width: min(90%,550px) }
+  header { padding: 19px 0; gap: 12px }
+  header nav { gap: 15px; font-size: 14px }
+  header nav a:last-child { padding: 6px 12px }
+  .brand { font-size: 21px; gap: 7px }
+  .brand svg { width: 34px; height: 34px }
+  .hero { grid-template-columns: 1fr; padding: 12px 0 32px }
+  .hero-copy { padding: 10px 0 2px }
+  .hero h1 { font-size: clamp(46px,12.9vw,73px); margin: 18px 0 }
+  .intro { max-width: none; font-size: 17px }
+  .cta { margin-top: 20px; padding: 13px 21px }
+  .art { max-width: 480px; margin: 12px auto 0 }
+  .steps { grid-template-columns: 1fr; gap: 28px; padding: 32px 0 }
+  .step { display: grid; grid-template-columns: 38px 1fr; column-gap: 15px }
+  .step span { grid-row: span 2 }
+  .step h2 { margin: 4px 0 7px }
+  .plus { border-radius: 20px; padding: 24px; gap: 12px }
+  .article { margin: 32px auto 50px; font-size: 16px }
+}
+@media (max-width: 490px) {
+  header { flex-wrap: wrap; row-gap: 8px }
+  header nav { width: 100%; justify-content: space-between; border-bottom: 1px solid var(--line); padding-bottom: 8px }
+  .badge { font-size: 13px; padding: 5px 12px }
+}
