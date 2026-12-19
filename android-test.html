@@ -21,7 +21,7 @@
     .join-apps li:first-child a{background:var(--pine);color:white;border-color:var(--pine)}
     .join-apps li:first-child b{background:var(--lime)}
     .join-apps a:is(:hover,:focus-visible){outline:3px solid #82b97a;outline-offset:2px}
-    .beta .welcome{background:#f1f4da;padding:16px 19px;border-radius:15px;margin:17px 0 12px;font-size:16px}
+    .join-apps .pending{display:flex;align-items:center;gap:14px;border:1px dashed #b2bfb2;border-radius:16px;background:#f2f4ef;padding:15px 18px;color:#465b53}.join-apps .pending b{flex-shrink:0}.beta .welcome{background:#f1f4da;padding:16px 19px;border-radius:15px;margin:17px 0 12px;font-size:16px}
     .beta details{border-block:1px solid var(--line);padding:15px 0;margin-top:16px}
     .beta summary{cursor:pointer;color:var(--pine);font-weight:600}
     .beta .note{font-size:15px;line-height:1.5}
@@ -45,9 +45,9 @@
     <ol class="join-apps">
       <li><a href="https://groups.google.com/g/omniapps-android-test" target="_blank" rel="noopener noreferrer"><b>1</b><span><strong>Google Grubuna katıl</strong><small>Uygunluk koşullarını karşılıyorsan “Gruba katıl”ı seç ve buraya dön.</small></span></a></li>
       <li><a href="https://play.google.com/apps/testing/net.storyload.viewer" target="_blank" rel="noopener noreferrer"><b>2</b><span><strong>Instagram Anon View &amp; Download testine katıl</strong><small>Play’de katılımı onayla ve uygulamayı yükle.</small></span></a></li>
-      <li><a href="https://play.google.com/apps/testing/apps.omni.policeradar" target="_blank" rel="noopener noreferrer"><b>3</b><span><strong>Police Radar testine katıl</strong><small>İkinci teste de kaydol ve uygulamayı yükle.</small></span></a></li>
+      <li class="pending" aria-disabled="true"><b>3</b><span><strong>Police Radar · Google incelemesinde</strong><small>Test henüz açılmadı. Grupta kalman yeterli. Bağlantı açıldığında burada görünecek.</small></span></li>
     </ol>
-    <p class="note">Grup açık. Henüz onaylanmamış sürümlerin bağlantıları çalışmayabilir. İki bağlantıyı da grupta bulabilirsin. Her testin 14 günlük süresi Play’de o teste katıldığında başlar.</p>
+    <p class="note">Instagram testi açıldı. Kişisel kod için 1.0.3 sürümünü bekle. Yeni açılan bağlantıların çalışması birkaç saat sürebilir. Her testin 14 günlük süresi Play’de o teste katıldığında başlar.</p>
     <p class="welcome"><strong>İlk 12 uygun gönüllüye iki uygulamada ömür boyu tam erişim.</strong> Grup üyeliği başvuru için yeterli. Test sürümleri hazır olunca kişisel kodlarını grup hesabının e-postasına göndereceğiz. Kart, abonelik, puan veya yorum gerekmez. Kodun gelene kadar ödeme yapma.</p>
     <details>
       <summary>Ücretsiz erişim nasıl çalışır?</summary>
@@ -65,9 +65,9 @@
       <ol class="join-apps">
         <li><a href="https://groups.google.com/g/omniapps-android-test" target="_blank" rel="noopener noreferrer"><b>1</b><span><strong>Join the Google Group</strong><small>If you meet the requirements, select “Join group” and return here.</small></span></a></li>
         <li><a href="https://play.google.com/apps/testing/net.storyload.viewer" target="_blank" rel="noopener noreferrer"><b>2</b><span><strong>Join the Instagram Anon View &amp; Download test</strong><small>Opt in on Google Play, then install the app.</small></span></a></li>
-        <li><a href="https://play.google.com/apps/testing/apps.omni.policeradar" target="_blank" rel="noopener noreferrer"><b>3</b><span><strong>Join the Police Radar test</strong><small>Opt in separately and install the second app.</small></span></a></li>
+        <li class="pending" aria-disabled="true"><b>3</b><span><strong>Police Radar · Under Google review</strong><small>The test isn’t open yet. Stay in the group. The link will appear here when available.</small></span></li>
       </ol>
-      <p class="note">The group is open now. Play links may be unavailable until Google approves the releases. Both links will remain in the group. Each 14-day period starts when you opt in to that app on Play.</p>
+      <p class="note">The Instagram test is open. Wait for version 1.0.3 to enter your personal code. New links can take a few hours to work. Each 14-day period starts when you opt in to that app on Play.</p>
       <p class="welcome"><strong>Lifetime access to both apps for the first 12 eligible volunteers.</strong> Joining the group is enough to apply. We’ll send personal codes to your group email address once the test builds are ready. No card, subscription, rating or review required. Please wait for your codes before making any purchase.</p>
       <details>
         <summary>How does free access work?</summary>
