@@ -21,7 +21,7 @@
     .join-apps li:first-child a{background:var(--pine);color:white;border-color:var(--pine)}
     .join-apps li:first-child b{background:var(--lime)}
     .join-apps a:is(:hover,:focus-visible){outline:3px solid #82b97a;outline-offset:2px}
-    .join-apps .pending{display:flex;align-items:center;gap:14px;border:1px dashed #b2bfb2;border-radius:16px;background:#f2f4ef;padding:15px 18px;color:#465b53}.join-apps .pending b{flex-shrink:0}.beta .welcome{background:#f1f4da;padding:16px 19px;border-radius:15px;margin:17px 0 12px;font-size:16px}
+    .join-apps a.pending{border:1px dashed #a9b7a9;background:#f2f4ef;color:#364e43}.beta .welcome{background:#f1f4da;padding:16px 19px;border-radius:15px;margin:17px 0 12px;font-size:16px}
     .beta details{border-block:1px solid var(--line);padding:15px 0;margin-top:16px}
     .beta summary{cursor:pointer;color:var(--pine);font-weight:600}
     .beta .note{font-size:15px;line-height:1.5}
@@ -45,8 +45,8 @@
     <p class="welcome" id="free-tr"><strong>Ücretsiz sürümler Google Play incelemesinde.</strong> Play’deki 178 bölgenin tamamı için başvurduk. Onaydan sonra Instagram 1.0.4 ve Police Radar 1.0.2 testlerinde tüm özellikler ücretsiz olacak. Test için kart, kod veya abonelik gerekmeyecek. Eski sürümde fiyat görürsen ödeme yapma, güncellemeyi bekle.</p>
     <ol class="join-apps">
       <li><a href="https://groups.google.com/g/omniapps-android-test" target="_blank" rel="noopener noreferrer"><b>1</b><span><strong>Google Grubuna katıl</strong><small>Uygunluk koşullarını karşılıyorsan “Gruba katıl”ı seç ve buraya dön.</small></span></a></li>
-      <li><a href="https://play.google.com/apps/testing/net.storyload.viewer" target="_blank" rel="noopener noreferrer"><b>2</b><span><strong>Instagram Anon View &amp; Download testine katıl</strong><small>Ücretsiz tam erişim için 1.0.4 sürümünü bekle. Bölgen henüz açılmadıysa onaydan sonra tekrar dene.</small></span></a></li>
-      <li class="pending" aria-disabled="true"><b>3</b><span><strong>Police Radar · Google incelemesinde</strong><small>Test henüz açılmadı. Grupta kalman yeterli. Bağlantı açıldığında burada görünecek.</small></span></li>
+      <li><a href="https://play.google.com/apps/testing/net.storyload.viewer" target="_blank" rel="noopener noreferrer"><b>2</b><span><strong>Instagram Anon View &amp; Download testine katıl</strong><small>1.0.2’de Plus uyarısı çıkarsa ödeme yapma. Ücretsiz 1.0.4 sürümünü bekle.</small></span></a></li>
+      <li><a class="pending" href="https://play.google.com/apps/testing/apps.omni.policeradar" target="_blank" rel="noopener noreferrer"><b>3</b><span><strong>Police Radar · Onaydan sonra katıl</strong><small>1.0.2 incelemede. “Test sürümü henüz çıkmadı” uyarısı alırsan grupta kal ve onaydan sonra bu bağlantıyı tekrar aç.</small></span></a></li>
     </ol>
     <p class="note">Her testin 14 günü o teste kaydolduğunda başlar. Yeni Play bağlantılarının açılması birkaç saat sürebilir.</p>
     <p class="note"><strong>İlk 12 uygun gönüllüye iki uygulamada ömür boyu tam erişim.</strong> Gruba katılman yeterli. Kişisel kodlarını sürümler hazır olduğunda grup hesabının e-postasına göndereceğiz. Kodlar testten sonra da tam erişimi korur.</p>
@@ -66,8 +66,8 @@
       <p class="welcome" id="free-en"><strong>Free builds are under Google Play review.</strong> We requested all 178 regions. Once approved, Instagram 1.0.4 and Police Radar 1.0.2 will include all features for free during testing. No card, code or subscription needed. If an older version shows a price, do not pay. Wait for the update.</p>
       <ol class="join-apps">
         <li><a href="https://groups.google.com/g/omniapps-android-test" target="_blank" rel="noopener noreferrer"><b>1</b><span><strong>Join the Google Group</strong><small>If you meet the requirements, select “Join group” and return here.</small></span></a></li>
-        <li><a href="https://play.google.com/apps/testing/net.storyload.viewer" target="_blank" rel="noopener noreferrer"><b>2</b><span><strong>Join the Instagram Anon View &amp; Download test</strong><small>Wait for 1.0.4 for full free access. If your region is unavailable, try again after approval.</small></span></a></li>
-        <li class="pending" aria-disabled="true"><b>3</b><span><strong>Police Radar · Under Google review</strong><small>The test isn’t open yet. Stay in the group. The link will appear here when available.</small></span></li>
+        <li><a href="https://play.google.com/apps/testing/net.storyload.viewer" target="_blank" rel="noopener noreferrer"><b>2</b><span><strong>Join the Instagram Anon View &amp; Download test</strong><small>If 1.0.2 asks you to check Plus, do not pay. Wait for the free 1.0.4 update.</small></span></a></li>
+        <li><a class="pending" href="https://play.google.com/apps/testing/apps.omni.policeradar" target="_blank" rel="noopener noreferrer"><b>3</b><span><strong>Police Radar · Join after approval</strong><small>Version 1.0.2 is in review. If the test is unavailable, stay in the group and reopen this link after approval.</small></span></a></li>
       </ol>
       <p class="note">Each 14-day period starts when you opt in to that app on Play. A new Play link can take a few hours to work.</p>
       <p class="note"><strong>Lifetime access to both apps for the first 12 eligible volunteers.</strong> Joining this group is enough to apply. We’ll send personal codes to your group email address once the builds are ready. The codes keep full access open after testing.</p>
