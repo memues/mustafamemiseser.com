@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fafaf6">
-  <meta name="description" content="Storyload hangi verileri işler? Android uygulaması, Google Play doğrulaması, cihazda saklanan dosyalar ve silme talepleri hakkında bilgiler.">
-  <title>Gizlilik politikası · Storyload</title>
+  <meta name="description" content="Instagram Anon View &amp; Download ve Storyload hizmetinin işlediği veriler, ücretsiz arama kaydı, saklama süreleri ve veri silme talepleri.">
+  <title>Gizlilik politikası · Instagram Anon View &amp; Download</title>
   <link rel="canonical" href="https://mustafamemiseser.com/privacy.html">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -20,9 +20,9 @@
     </nav>
   </header>
   <main id="ana" class="article">
-    <p class="kicker">Storyload · 18 Aralık 2026</p>
+    <p class="kicker">omni.apps · 19 Aralık 2026</p>
     <h1>Gizlilik politikası</h1>
-    <p>Storyload, omni.apps tarafından geliştirilen bir Android uygulamasıdır. Bu politika Storyload uygulamasını ve mustafamemiseser.com adresindeki tanıtım sitesini kapsar. Storyload hesabı açman veya Instagram şifreni vermen gerekmez.</p>
+    <p>Bu politika, omni.apps tarafından geliştirilen <strong>Instagram Anon View &amp; Download</strong> Android uygulamasını, uygulamanın kullandığı Storyload API’sini, Storyload Plus hizmetini ve mustafamemiseser.com sitesini kapsar. Uygulama cihazında <strong>Instagram Anonymous Viewer and Downloader</strong> adıyla görünür. Ayrı bir hesap açman veya Instagram şifreni vermen gerekmez.</p>
     <nav class="jump" aria-label="Bu sayfada">
       <a href="#isleme">İşlenen veriler</a>
       <a href="#cihaz">Cihazındaki veriler</a>
@@ -33,12 +33,14 @@
     <p><strong>İçerik arama ve görüntüleme.</strong> Arama başlattığında girdiğin kullanıcı adı veya Instagram bağlantısı sunucuya iletilir. Sonuçları getirirken herkese açık profil bilgileri, içerik kimlikleri, medya adresleri ve seçtiğin dosyalar işlenir. İçerik sunulurken geçici önbellek kullanılabilir.</p>
     <p><strong>Web sitesi.</strong> Bu statik sayfaları GitHub Pages barındırır. GitHub, güvenlik amacıyla ziyaretçilerin IP adreslerini <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">kaydeder</a>. Sayfalarda reklam veya analiz betiği yoktur.</p>
     <p><strong>Bağlantı ve güvenlik.</strong> Uygulamanın sunucusu ve ağ hizmetleri IP adresi, istek adresi ve zaman gibi teknik bilgileri işleyebilir. Kötüye kullanımı önlemek için kısa süreli istek sayaçları kullanılır.</p>
-    <p><strong>Uygulama doğrulaması.</strong> Uygulama cihazda bir imza anahtarı oluşturur. Özel anahtar cihazda kalır. Sunucu, açık anahtarı ve imzayı kontrol eder. Açık anahtarın özetinden türetilen kurulum kimliği, erişim türü ve geçerlilik süresi yetki kaydında yer alır.</p>
-    <p id="deneme"><strong>24 saatlik ücretsiz deneme.</strong> Deneme için Play Integrity kontrolü gerekir. Tekrarlanan denemeleri önlemek için uygulama, kendisine özel Android kimliğinin (Android ID) özetini cihazda oluşturur. Sunucuya ham kimlik gönderilmez. Sunucu bu özetten türettiği kaydı deneme başlangıcından itibaren <strong>365 gün</strong> saklar.</p>
-    <p><strong>Ödeme ve Google Play.</strong> Denemede kart istenmez. Deneme otomatik yenilenmez veya ücretli aboneliğe dönüşmez. Aylık Plus aboneliği yalnızca Google Play’de ayrıca onay verirsen başlar. Sunucu, Play Integrity belirtecini ve abonelik varsa satın alma belirtecini Google üzerinden doğrular. Yetki kaydına satın alma belirtecinin özeti yazılır. Ödemeyi Google Play yürütür.</p>
+    <p><strong>Uygulama doğrulaması.</strong> Uygulama cihazında bir imza anahtarı oluşturur. Özel anahtar cihazda kalır. Sunucu, açık anahtarı ve imzayı kontrol eder. Yetki kaydında açık anahtarın SHA-256 özetinden üretilen kurulum kimliği, erişim türü ve geçerlilik süresi yer alır.</p>
+    <p id="deneme"><strong>Cihaz başına bir ücretsiz arama.</strong> Uygulama Play Integrity ile doğrulama yapar. Uygulamaya özel Android kimliğinden cihazda bir SHA-256 özeti üretir ve sunucuya yalnızca bu özeti gönderir. Ham Android kimliği cihazda kalır. Sunucu gelen değerin ikinci bir SHA-256 özetini alır. Aynı cihazda tekrar kullanımı sınırlamak için ilk başarılı aramadan itibaren bu özeti ve hakkın bitiş zamanını <strong>365 gün</strong> saklar.</p>
+    <p>Doğrulama oturumu 30 dakika geçerlidir. Eşzamanlı aramaları önlemek için istek işlenirken en fazla üç dakika geçerli bir kayıt oluşturulur. Geçersiz veya başarısız sorgular ücretsiz hakkı tüketmez.</p>
+    <p><strong>Sonuca erişim.</strong> Bir kullanıcı adı veya URL ile başarılı arama yaptığında, o sonuca bağlı görüntüleme ve indirme izinleri <strong>30 dakika</strong> geçerlidir. Bu izinler, cihaz özetiyle birlikte ilgili kullanıcı adı, içerik kimliği veya medya adresinden hesaplanan SHA-256 özetleriyle kontrol edilir. İzin tablosunda bu bilgiler açık metin olarak saklanmaz.</p>
+    <p><strong>Ödeme ve Google Play.</strong> Ücretsiz arama kart gerektirmez ve otomatik olarak aboneliğe dönüşmez. Aylık Storyload Plus aboneliği yalnızca Google Play’de ayrıca onay verirsen başlar. Sunucu, Play Integrity belirtecini ve abonelik varsa satın alma belirtecini Google üzerinden doğrular. Yetki kaydına satın alma belirtecinin SHA-256 özeti yazılır. Ödemeyi Google Play yürütür.</p>
     <p><strong>Şikâyetler ve destek.</strong> Uygulama içi bildirimlerde ilgili kullanıcı adı veya içerik kimliği, bildirim nedeni ve zamanı kaydedilir. E-posta gönderdiğinde adresin, mesajın ve eklerin talebini yanıtlamak için kullanılır.</p>
     <h2>Veriler ne kadar tutulur?</h2>
-    <p>İstek kontrolü kayıtları birkaç dakika geçerlidir. Her abonelik kontrolünde verilen erişim en fazla bir saat, test cihazı eşleştirmesi ise yedi gün sürer. Dönemsel temizlikte süresi dolan erişim kayıtları, 365 günlük saklama süresini dolduran deneme kayıtları ve 30 günü aşan şikâyetler silinir. Bu süreler destek yazışmaları ve altyapı günlükleri için geçerli değildir.</p>
+    <p>İstek kontrolü kayıtları birkaç dakika geçerlidir. Her abonelik doğrulaması en fazla bir saatlik erişim sağlar. Test cihazı eşleştirmesi yedi gün sürer. Dönemsel temizlikte süresi dolan oturum ve izin kayıtları, 365 günü dolan ücretsiz arama kayıtları ve 30 günü aşan şikâyetler silinir. Bu süreler destek yazışmaları ve altyapı günlükleri için geçerli değildir.</p>
     <h2 id="cihaz">Cihazında neler kalır?</h2>
     <p>Tercihlerin, engellediğin profiller ve indirme geçmişin uygulamanın yerel alanında tutulur. Geçmiş, dosya adını ve konumunu, türünü ve kayıt zamanını içerir. Kaydettiğin fotoğraf ve videolar Android’in İndirilenler klasörüne yazılır. Paylaşmayı seçersen ilgili dosyaya seçtiğin uygulama erişebilir.</p>
     <p>Geçmişi temizlemek, uygulama verilerini sıfırlamak veya uygulamayı kaldırmak indirdiğin dosyaları silmez. Bunları cihazının dosya yöneticisinden silebilirsin.</p>
@@ -48,17 +50,18 @@
     </section>
     <section lang="en">
       <h2 id="english">Privacy in English</h2>
-      <p>Storyload by omni.apps does not require an app account or your Instagram password. Our service processes usernames, links, public media and technical request information, including IP addresses. GitHub Pages hosts this static site and <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">logs visitor IP addresses for security</a>. These pages contain no advertising or analytics scripts.</p>
-      <p>The free 24-hour trial requires Play Integrity. To prevent repeated trials, the app hashes its app-scoped Android ID on the device. It sends the hash without the raw ID. Our server stores a further hash for 365 days from the start of the trial, then removes it during routine cleanup.</p>
-      <p>The trial requires no card and ends without renewal or charges. A paid monthly Plus subscription starts only if you confirm it separately in Google Play. Google Play handles billing. We verify Play Integrity and any purchase token with Google.</p>
-      <p>The app signs requests with an installation key. Access records include a key-derived ID, access type, expiry and any purchase token hash. Each subscription check grants up to an hour of access. Test pairing lasts seven days.</p>
+      <p>This policy covers <strong>Instagram Anon View &amp; Download</strong> by omni.apps, labelled Instagram Anonymous Viewer and Downloader on Android, the Storyload API and Plus service, and this website. The app and service are independent of Instagram and Meta. No app account or Instagram password is required. We process usernames, links, public media and technical request information, including IP addresses. GitHub Pages hosts this site and <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">logs visitor IP addresses for security</a>. These pages have no advertising or analytics scripts.</p>
+      <p>Each device gets one free successful search by username or URL. The app uses Play Integrity and sends a SHA-256 hash derived from the app-scoped Android ID. The raw ID stays on the device. To prevent repeated use, our server hashes that value again with SHA-256 and stores the second hash and expiry for 365 days from the first successful search.</p>
+      <p>The initial verification session lasts 30 minutes. A temporary reservation of up to three minutes prevents simultaneous searches. Failed and invalid searches do not count. After a successful search, viewing and permitted downloads for that result remain available for 30 minutes. The permission table stores device-specific SHA-256 hashes derived from usernames, item IDs or media URLs instead of the original values. Routine cleanup removes expired records.</p>
+      <p>The free search requires no card and never starts a subscription. A monthly Storyload Plus subscription starts only if you confirm it separately in Google Play. Google Play handles billing. We verify Play Integrity and any purchase token with Google.</p>
+      <p>The app signs requests with an installation key. Access records include a SHA-256 hash of the public key, access type, expiry and a SHA-256 hash of any purchase token. Each subscription check grants up to an hour of access. Test pairing lasts seven days.</p>
       <p>Reports include the relevant username or item ID, reason and time. Routine cleanup removes expired access records and reports older than 30 days. These periods do not apply to support correspondence or infrastructure logs.</p>
       <p>Preferences, blocks and download history stay on your device. Saved files remain in Downloads until you remove them. Sharing grants access to your chosen app. For questions, correction or <a href="support.html#english">deletion requests</a>, email <a href="mailto:006brk@gmail.com">006brk@gmail.com</a>.</p>
     </section>
   </main>
   <footer class="wrap">
     <div><strong>Storyload</strong> · omni.apps</div>
-    <div>Storyload bağımsız bir uygulamadır. Instagram veya Meta ile bağlantısı yoktur.</div>
+    <div>omni.apps bağımsız bir geliştiricidir. Uygulamanın ve Storyload hizmetinin Instagram veya Meta ile bağlantısı yoktur.</div>
     <a href="mailto:006brk@gmail.com">006brk@gmail.com</a>
   </footer>
 </body>
