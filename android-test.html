@@ -8,6 +8,26 @@
   <meta name="description" content="İki Android uygulamasını 14 gün deneyecek 12 gönüllü arıyoruz. Türkiye ve ABD’den ücretsiz katıl. Join our Android beta and test both apps.">
   <title>Android beta · 12 gönüllü arıyoruz · Test both apps · omni.apps</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    .beta{width:min(800px,91%);margin-top:30px}
+    .beta h1,.beta h2.hero-title{font-size:clamp(32px,4.4vw,52px);line-height:1.09;letter-spacing:-.048em;margin:12px 0 14px;color:var(--ink)}
+    .beta .steps{display:grid;gap:10px;margin:20px 0 14px;padding:0;list-style:none}
+    .steps li+li{margin:0}
+    .steps a{display:grid;grid-template-columns:36px 1fr auto;gap:14px;align-items:center;padding:16px 18px;text-decoration:none;border-radius:16px;background:#e8efe6;line-height:1.3;color:var(--pine);border:1px solid #d8e4d5}
+    .steps strong{font-size:18px;color:inherit}
+    .steps small{display:block;font-size:14px;margin-top:4px}
+    .steps b{display:grid;place-content:center;background:white;border-radius:50%;width:36px;height:36px;font-size:16px;color:var(--pine)}
+    .steps a:after{content:"↗";font-size:23px}
+    .steps li:first-child a{background:var(--pine);color:white;border-color:var(--pine)}
+    .steps li:first-child b{background:var(--lime)}
+    .steps a:is(:hover,:focus-visible){outline:3px solid #82b97a;outline-offset:2px}
+    .beta .welcome{background:#f1f4da;padding:16px 19px;border-radius:15px;margin:17px 0 12px;font-size:16px}
+    .beta details{border-block:1px solid var(--line);padding:15px 0;margin-top:16px}
+    .beta summary{cursor:pointer;color:var(--pine);font-weight:600}
+    .beta .note{font-size:15px;line-height:1.5}
+    .beta section[lang=en]{margin-top:46px;padding-top:28px;border-top:2px solid var(--line)}
+    @media(max-width:530px){.steps a{grid-template-columns:30px 1fr auto;padding:14px 12px;gap:10px}.steps b{width:30px;height:30px}.steps strong{font-size:16px}.beta .welcome{font-size:15px}.beta h1{font-size:33px}}
+  </style>
 </head>
 <body>
   <a class="skip" href="#ana">İçeriğe geç</a>
@@ -18,50 +38,46 @@
       <a href="#english" lang="en">English</a>
     </nav>
   </header>
-  <main class="article" id="ana">
-    <p class="kicker">Google Play · Kapalı beta · Türkiye ve ABD</p>
-    <h1>İki uygulamayı da deneyecek 12 gönüllü arıyoruz</h1>
-    <p>Bir hikâyeyi kaydetmek kolay mı? Bir videodaki iki aracın hızını karşılaştırırken neyi değiştirmemizi isterdin? İki Android uygulamamızı farklı günlerde dene ve deneyimini paylaş.</p>
-    <p><strong>16 yaş ve üzeri</strong> olman, Android 10 veya üzeri bir telefon kullanman ve Google Play ülkenin Türkiye veya ABD olması gerekiyor. Katılım ücretsiz ve gönüllü. Satın alma gerekmiyor.</p>
-    <div class="callout">
-      <h2>İki teste de nasıl katılırım?</h2>
-      <ol>
-        <li>Google Play’de kullandığın hesapla gruba katıl. Üye listesini yalnızca grup sahibi görebilir.</li>
-        <li>Her uygulama Google’dan onay aldığında gruptaki bağlantısını aç. İki uygulama için de Play’de ayrı ayrı teste katıl ve uygulamaları yükle.</li>
-        <li>Her testte katılımı onayladığın günden itibaren <strong>kesintisiz 14 gün</strong> kayıtlı kal. Bu süre boyunca gruptan ayrılma.</li>
+  <main class="article beta" id="ana">
+    <p class="kicker">Android 10+ · 16 yaş ve üzeri · Google Play ülkesi Türkiye veya ABD</p>
+    <h1>İki uygulamanın ücretsiz testine katıl</h1>
+    <p>İki Android uygulamamızı da deneyecek 12 gönüllü arıyoruz. Üç adımda da telefonundaki Google Play hesabını kullan.</p>
+    <ol class="steps">
+      <li><a href="https://groups.google.com/g/omniapps-android-test" target="_blank" rel="noopener noreferrer"><b>1</b><span><strong>Google Grubuna katıl</strong><small>“Gruba katıl”ı seç, sonra bu sayfaya dön.</small></span></a></li>
+      <li><a href="https://play.google.com/apps/testing/net.storyload.viewer" target="_blank" rel="noopener noreferrer"><b>2</b><span><strong>Instagram Anon View &amp; Download testine katıl</strong><small>Play’de katılımı onayla ve uygulamayı yükle.</small></span></a></li>
+      <li><a href="https://play.google.com/apps/testing/apps.omni.policeradar" target="_blank" rel="noopener noreferrer"><b>3</b><span><strong>Police Radar testine katıl</strong><small>İkinci teste de kaydol ve uygulamayı yükle.</small></span></a></li>
+    </ol>
+    <p class="note">Grup açık. Google’ın onayı beklenirken Play bağlantısı çalışmayabilir. İki testin de bağlantıları grupta kalacak. Her testin 14 günlük süresi Play’de o teste katıldığında başlar.</p>
+    <p class="welcome"><strong>İlk 12 uygun gönüllüye iki uygulamada ömür boyu tam erişim.</strong> Grup üyeliği başvuru için yeterli. Test sürümleri hazır olunca kişisel kodlarını grup hesabının e-postasına göndereceğiz. Kart, abonelik, puan veya yorum gerekmez. Kodun gelene kadar ödeme yapma.</p>
+    <details>
+      <summary>Ücretsiz erişim nasıl çalışır?</summary>
+      <p>Katılmadan önce bu sayfanın başındaki yaş, telefon ve ülke koşullarını karşıladığından emin ol. İki uygulamayı denemek için gruba katılan ilk 12 uygun kişiye üyelik sırasıyla birer kod çifti ayrılır. Üye listesini yalnızca grup sahibi görür. Kodlar kişiseldir, satılamaz, nakit değeri yoktur. İndirme, puan, geri bildirim veya 14 günü tamamlama şartına bağlı değildir.</p>
+      <p>Police Radar kodunu kendi Play hesabında 18 Aralık 2027’den önce kullan. Instagram uygulamasında gönüllü kodunu aynı anda bir kurulumda kullanabilirsin. Yeni telefonda aynı kodla erişimi taşıyabilirsin. Diğer katılımcılar her iki uygulamada ücretsiz örnekleri kullanabilir. Normal deneme Instagram’da tek başarılı canlı sorgu, Police Radar’da 24 saat tam erişim sunar. İsteğe bağlı satın alımlar ücretlidir.</p>
+    </details>
+    <h2>İki küçük deneme</h2>
+    <p>Instagram uygulamasında örnek profilin hikâyeleri arasında geçiş yap. Yalnızca sana ait veya izinli içerikleri kaydet. Police Radar’da örnek videodaki iki aracın tahmini hızlarını karşılaştır. Sürüş sırasında kullanma.</p>
+    <p>İki testte de kesintisiz 14 gün kalıp uygulamaları farklı günlerde denemeni rica ediyoruz. İstersen <a href="mailto:006brk@gmail.com?subject=Android%20beta%20TR">deneyimini bize yaz</a>. Şifre, ödeme bilgisi veya özel fotoğraf gönderme.</p>
+    <nav class="jump" aria-label="Gizlilik"><a href="privacy.html">Instagram uygulamasının gizliliği</a><a href="police-radar.html#tr">Police Radar gizliliği</a></nav>
+    <section lang="en" aria-labelledby="en-title" id="english">
+      <p class="kicker">Android 10+ · Age 16+ · Google Play country Türkiye or US</p>
+      <h2 class="hero-title" id="en-title">Join both Android betas for free</h2>
+      <p>We need 12 volunteers for both Android betas. Use the Google Play account on your phone for all three steps.</p>
+      <ol class="steps">
+        <li><a href="https://groups.google.com/g/omniapps-android-test" target="_blank" rel="noopener noreferrer"><b>1</b><span><strong>Join the Google Group</strong><small>Select “Join group”, then return here.</small></span></a></li>
+        <li><a href="https://play.google.com/apps/testing/net.storyload.viewer" target="_blank" rel="noopener noreferrer"><b>2</b><span><strong>Join the Instagram Anon View &amp; Download test</strong><small>Opt in on Google Play, then install the app.</small></span></a></li>
+        <li><a href="https://play.google.com/apps/testing/apps.omni.policeradar" target="_blank" rel="noopener noreferrer"><b>3</b><span><strong>Join the Police Radar test</strong><small>Opt in separately and install the second app.</small></span></a></li>
       </ol>
-      <a class="cta" href="https://groups.google.com/g/omniapps-android-test">Google Grubuna katıl</a>
-      <p class="note">Grup şu anda katılıma açık. Test bağlantıları Google Play onayına kadar çalışmayabilir. Yalnızca gruba katılmak test süresini başlatmaz.</p>
-    </div>
-    <h2>Neyi denemeni istiyoruz?</h2>
-    <ul>
-      <li><strong lang="en">Instagram Anon View &amp; Download</strong> herkese açık içerikleri görüntülemeyi ve izinli dosyaları kaydetmeyi sağlar. Çevrimdışı örnek profili açıp hikâyeler arasında geçiş yap. İstersen tek ücretsiz başarılı aramanı kendi içeriğinde dene. <a href="privacy.html">Gizlilik bilgileri</a></li>
-      <li><strong lang="en">Police Radar: Speed Estimator</strong> videodaki araçların hızını telefonda tahmin eder. Örnek videoyu açıp iki aracın tahminlerini karşılaştır. Canlı kamera ve kendi videoların için tam deneme 24 saat sürer. Sürüş sırasında kullanma. <a href="police-radar.html#tr">Gizlilik bilgileri</a></li>
-    </ul>
-    <p>Her iki uygulamadaki ücretsiz örnekleri farklı günlerde tekrar deneyebilirsin. <a href="mailto:006brk@gmail.com?subject=Android%20beta%20TR">Geri bildirim gönderirken</a> uygulama adını, Android sürümünü, ne beklediğini ve ne olduğunu yaz. Şifre, ödeme bilgisi veya kişisel görüntü gönderme.</p>
-
-    <section lang="en" aria-labelledby="english">
-      <p class="kicker" style="margin-top:3em">Google Play · Closed Android beta · Türkiye and the US</p>
-      <h2 id="english">We need 12 volunteers to test both Android apps</h2>
-      <p>How easy is it to save a story? Can you compare two vehicles’ speeds in a video? Try both apps on several days and tell us what you would change.</p>
-      <p>You’ll need to be <strong>16 or older</strong> with an Android 10 or newer phone and a Google Play account set to Türkiye or the US. Participation is voluntary and unpaid. No purchase is required.</p>
-      <div class="callout">
-        <h2>How to join both tests</h2>
-        <ol>
-          <li>Join the group with the account you use for Google Play. Only the group owner can see the member list.</li>
-          <li>After Google Play approves each app, use its link in the group to opt in and install it. Repeat for the other app.</li>
-          <li>Stay in the group and in each test for <strong>14 consecutive days</strong> from the day you opt in to that test.</li>
-        </ol>
-        <a class="cta" href="https://groups.google.com/g/omniapps-android-test">Join the Google Group</a>
-        <p class="note">You can join the group now. Test links may be unavailable until Google Play approval. Joining the group alone does not start the 14 days.</p>
-      </div>
-      <h2>What to try</h2>
-      <ul>
-        <li><strong>Instagram Anon View &amp; Download</strong> lets you view public media and save content you have permission to download. Open the offline sample profile and switch between stories. You can also use one free successful live search on your own content. <a href="privacy.html#english">Privacy details</a></li>
-        <li><strong>Police Radar: Speed Estimator</strong> estimates vehicle speeds on your phone. Play the sample video and compare the estimates for two vehicles. Live camera and personal video features have a 24-hour trial. Never use the app while driving. <a href="police-radar.html#en">Privacy details</a></li>
-      </ul>
-      <p>Both apps have free samples you can revisit throughout the test. <a href="mailto:006brk@gmail.com?subject=Android%20beta%20EN">Send feedback</a> with the app name, Android version, what you expected and what happened. Please leave out passwords, payment details and personal footage.</p>
-      <nav class="jump" aria-label="Language"><a href="#ana" lang="tr">Türkçeye dön</a></nav>
+      <p class="note">The group is open now. Play links may be unavailable until Google approves the releases. Both links will remain in the group. Each 14-day period starts when you opt in to that app on Play.</p>
+      <p class="welcome"><strong>Lifetime access to both apps for the first 12 eligible volunteers.</strong> Joining the group is enough to apply. We’ll send personal codes to your group email address once the test builds are ready. No card, subscription, rating or review required. Please wait for your codes before making any purchase.</p>
+      <details>
+        <summary>How does free access work?</summary>
+        <p>Please check the age, device and country requirements above before joining. We’ll reserve one pair of codes per person in order of joining the group for both apps. Only the group owner can see the member list. Codes are personal, may not be sold and have no cash value. Access does not depend on an install, rating, feedback or completing the 14 days.</p>
+        <p>Redeem Police Radar in your Play account before December 18, 2027. The Instagram volunteer code is valid for one installation at a time. Use the same code to transfer access to a new phone. Other participants can use the free samples in both apps. Standard trials include one successful live lookup and 24 hours of full radar access. Optional purchases cost money.</p>
+      </details>
+      <h2>Two things to try</h2>
+      <p>Switch between stories on the sample profile. Only save media you own or have permission to save. In Police Radar, compare the estimates for two vehicles in the sample video. Never use the app while driving.</p>
+      <p>Please try both apps on several days and stay enrolled in each for 14 consecutive days. You can <a href="mailto:006brk@gmail.com?subject=Android%20beta%20EN">email private feedback</a>. Please leave out passwords, payment information and personal photos.</p>
+      <nav class="jump" aria-label="Privacy and language"><a href="privacy.html#english">Viewer privacy</a><a href="police-radar.html#en">Radar privacy</a><a href="#ana" lang="tr">Türkçeye dön</a></nav>
     </section>
   </main>
   <footer class="wrap">
