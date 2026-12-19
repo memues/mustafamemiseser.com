@@ -11,22 +11,22 @@
   <style>
     .beta{width:min(800px,91%);margin-top:30px}
     .beta h1,.beta h2.hero-title{font-size:clamp(32px,4.4vw,52px);line-height:1.09;letter-spacing:-.048em;margin:12px 0 14px;color:var(--ink)}
-    .beta .steps{display:grid;gap:10px;margin:20px 0 14px;padding:0;list-style:none}
-    .steps li+li{margin:0}
-    .steps a{display:grid;grid-template-columns:36px 1fr auto;gap:14px;align-items:center;padding:16px 18px;text-decoration:none;border-radius:16px;background:#e8efe6;line-height:1.3;color:var(--pine);border:1px solid #d8e4d5}
-    .steps strong{font-size:18px;color:inherit}
-    .steps small{display:block;font-size:14px;margin-top:4px}
-    .steps b{display:grid;place-content:center;background:white;border-radius:50%;width:36px;height:36px;font-size:16px;color:var(--pine)}
-    .steps a:after{content:"↗";font-size:23px}
-    .steps li:first-child a{background:var(--pine);color:white;border-color:var(--pine)}
-    .steps li:first-child b{background:var(--lime)}
-    .steps a:is(:hover,:focus-visible){outline:3px solid #82b97a;outline-offset:2px}
+    .beta .join-apps{display:grid;grid-template-columns: minmax(0,1fr);gap:10px;margin:20px 0 14px;padding:0;list-style:none}
+    .beta .join-apps li+li{margin:0}
+    .join-apps a{display:grid;grid-template-columns:36px 1fr auto;gap:14px;align-items:center;padding:16px 18px;text-decoration:none;border-radius:16px;background:#e8efe6;line-height:1.3;color:var(--pine);border:1px solid #d8e4d5}
+    .join-apps strong{font-size:18px;color:inherit}
+    .join-apps small{display:block;font-size:14px;margin-top:4px}
+    .join-apps b{display:grid;place-content:center;background:white;border-radius:50%;width:36px;height:36px;font-size:16px;color:var(--pine)}
+    .join-apps a:after{content:"↗";font-size:23px}
+    .join-apps li:first-child a{background:var(--pine);color:white;border-color:var(--pine)}
+    .join-apps li:first-child b{background:var(--lime)}
+    .join-apps a:is(:hover,:focus-visible){outline:3px solid #82b97a;outline-offset:2px}
     .beta .welcome{background:#f1f4da;padding:16px 19px;border-radius:15px;margin:17px 0 12px;font-size:16px}
     .beta details{border-block:1px solid var(--line);padding:15px 0;margin-top:16px}
     .beta summary{cursor:pointer;color:var(--pine);font-weight:600}
     .beta .note{font-size:15px;line-height:1.5}
     .beta section[lang=en]{margin-top:46px;padding-top:28px;border-top:2px solid var(--line)}
-    @media(max-width:530px){.steps a{grid-template-columns:30px 1fr auto;padding:14px 12px;gap:10px}.steps b{width:30px;height:30px}.steps strong{font-size:16px}.beta .welcome{font-size:15px}.beta h1{font-size:33px}}
+    @media(max-width:530px){.join-apps a{grid-template-columns:30px 1fr auto;padding:14px 12px;gap:10px}.join-apps b{width:30px;height:30px}.join-apps strong{font-size:16px}.beta .welcome{font-size:15px}.beta h1{font-size:33px}}
   </style>
 </head>
 <body>
@@ -40,14 +40,14 @@
   </header>
   <main class="article beta" id="ana">
     <p class="kicker">Android 10+ · 16 yaş ve üzeri · Google Play ülkesi Türkiye veya ABD</p>
-    <h1>İki uygulamanın ücretsiz testine katıl</h1>
-    <p>İki Android uygulamamızı da deneyecek 12 gönüllü arıyoruz. Üç adımda da telefonundaki Google Play hesabını kullan.</p>
-    <ol class="steps">
-      <li><a href="https://groups.google.com/g/omniapps-android-test" target="_blank" rel="noopener noreferrer"><b>1</b><span><strong>Google Grubuna katıl</strong><small>“Gruba katıl”ı seç, sonra bu sayfaya dön.</small></span></a></li>
+    <h1>İki Android testine de katıl</h1>
+    <p>İki uygulamamızı 14 gün ücretsiz deneyecek 12 gönüllü arıyoruz. Her adımda aynı Google Play hesabını kullan.</p>
+    <ol class="join-apps">
+      <li><a href="https://groups.google.com/g/omniapps-android-test" target="_blank" rel="noopener noreferrer"><b>1</b><span><strong>Google Grubuna katıl</strong><small>Uygunluk koşullarını karşılıyorsan “Gruba katıl”ı seç ve buraya dön.</small></span></a></li>
       <li><a href="https://play.google.com/apps/testing/net.storyload.viewer" target="_blank" rel="noopener noreferrer"><b>2</b><span><strong>Instagram Anon View &amp; Download testine katıl</strong><small>Play’de katılımı onayla ve uygulamayı yükle.</small></span></a></li>
       <li><a href="https://play.google.com/apps/testing/apps.omni.policeradar" target="_blank" rel="noopener noreferrer"><b>3</b><span><strong>Police Radar testine katıl</strong><small>İkinci teste de kaydol ve uygulamayı yükle.</small></span></a></li>
     </ol>
-    <p class="note">Grup açık. Google’ın onayı beklenirken Play bağlantısı çalışmayabilir. İki testin de bağlantıları grupta kalacak. Her testin 14 günlük süresi Play’de o teste katıldığında başlar.</p>
+    <p class="note">Grup açık. Henüz onaylanmamış sürümlerin bağlantıları çalışmayabilir. İki bağlantıyı da grupta bulabilirsin. Her testin 14 günlük süresi Play’de o teste katıldığında başlar.</p>
     <p class="welcome"><strong>İlk 12 uygun gönüllüye iki uygulamada ömür boyu tam erişim.</strong> Grup üyeliği başvuru için yeterli. Test sürümleri hazır olunca kişisel kodlarını grup hesabının e-postasına göndereceğiz. Kart, abonelik, puan veya yorum gerekmez. Kodun gelene kadar ödeme yapma.</p>
     <details>
       <summary>Ücretsiz erişim nasıl çalışır?</summary>
@@ -62,8 +62,8 @@
       <p class="kicker">Android 10+ · Age 16+ · Google Play country Türkiye or US</p>
       <h2 class="hero-title" id="en-title">Join both Android betas for free</h2>
       <p>We need 12 volunteers for both Android betas. Use the Google Play account on your phone for all three steps.</p>
-      <ol class="steps">
-        <li><a href="https://groups.google.com/g/omniapps-android-test" target="_blank" rel="noopener noreferrer"><b>1</b><span><strong>Join the Google Group</strong><small>Select “Join group”, then return here.</small></span></a></li>
+      <ol class="join-apps">
+        <li><a href="https://groups.google.com/g/omniapps-android-test" target="_blank" rel="noopener noreferrer"><b>1</b><span><strong>Join the Google Group</strong><small>If you meet the requirements, select “Join group” and return here.</small></span></a></li>
         <li><a href="https://play.google.com/apps/testing/net.storyload.viewer" target="_blank" rel="noopener noreferrer"><b>2</b><span><strong>Join the Instagram Anon View &amp; Download test</strong><small>Opt in on Google Play, then install the app.</small></span></a></li>
         <li><a href="https://play.google.com/apps/testing/apps.omni.policeradar" target="_blank" rel="noopener noreferrer"><b>3</b><span><strong>Join the Police Radar test</strong><small>Opt in separately and install the second app.</small></span></a></li>
       </ol>
